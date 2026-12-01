@@ -9,7 +9,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/OmerUBeskese) · [LinkedIn](https://www.linkedin.com/in/%C3%B6mer-%C3%BCnal-be%C5%9Fkese-566477385/) · obeskese@gmail.com
+📫 [GitHub](https://github.com/OmerUBeskese) · [LinkedIn](www.linkedin.com/in/ömer-ünal-beşkese-566477385) · obeskese@gmail.com
 
 ---
 
@@ -51,5 +51,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 ---
 
 ## 💡 My favorite lab
-My favorite lab was week6 with linked arrays. they are complex however they give more freedom with memory and the location of data.
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
+My favorite lab was week6 on linked lists. The hardest part was keeping track of pointers so I didn't lose nodes when inserting or deleting. I learned that linked lists give up fast random access in exchange for flexible memory use, since nodes can be stored anywhere and the list can grow without resizing.
